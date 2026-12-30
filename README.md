@@ -17,4 +17,5 @@ Ahora estoy aprendiendo **Rust**.
 - Correo: [jd.hrez@gmail.com](mailto:jd.hrez@gmail.com)
 - Currículum: [ver en Google Drive](https://drive.google.com/file/d/1YSm66SiT46La3Q4p8715lxB2FFKl3KoQ/view)
 - Portafolio: [jonathan-hernandez-portfolio.netlify.app](https://jonathan-hernandez-portfolio.netlify.app/en)
-- Instagram: [@im_jonathan15](https://instagram.com/im_jonathan15)
+- LinkedIn: [Jonathan Hernández](https://www.linkedin.com/in/jonathan-hern%C3%A1ndez-9a5938215/)
+- Instagram: [@jonda_hr](https://www.instagram.com/jonda_hr/)
