@@ -15,5 +15,5 @@ Ahora estoy aprendiendo **Rust**.
 ### Contacto
 
 - Correo: [jd.hrez@gmail.com](mailto:jd.hrez@gmail.com)
-- Currículum: [ver en Google Drive](https://drive.google.com/file/d/1XvUJFcbnhvibrFsmYJfIpXPv_FT_8liC/view)
+- Currículum: [ver en Google Drive](https://drive.google.com/file/d/1YSm66SiT46La3Q4p8715lxB2FFKl3KoQ/view)
 - Instagram: [@im_jonathan15](https://instagram.com/im_jonathan15)
